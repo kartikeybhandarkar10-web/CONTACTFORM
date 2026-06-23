@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="contact form" description="Contact us for any inquiries or support.">
+        <title>Contact Us Form</title>
+        
+    </head>
+    <body>
+        <h1>HTML Support</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <hr>
+        <h2>Contact Us</h2>
+        <p>If you have any questions or need assistance, please feel free to contact us using the form below.</p>
+        <form action="submit_form.php" method="post">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="subject">Subject:</label><br>
+           <select id="subject" name="subject" required>
+                <option value="">--Please choose an option--</option>
+                <option value="general">General Inquiry</option>
+                <option value="support">Support Request</option>
+                <option value="feedback">Feedback</option>
+            </select><br><br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="5" minlength="10" required></textarea><br><br>
+
+            
+            <fieldset>
+                <legend>How did you hear about us?</legend>
+                <input type="radio" id="social_media" name="referral" value="social_media">
+                <label for="social_media">Social Media</label><br>
+                <input type="radio" id="friend" name="referral" value="friend">
+                <label for="friend">Friend</label><br>
+                <input type="radio" id="search_engine" name="referral" value="search_engine">
+                <label for="search_engine">Search Engine</label><br>
+                <input type="checkbox" id="news" name="referral" value="news">
+                <label for="news">Newsletter</label><br>
+                <input type="checkbox" id="other" name="referral" value="other">
+                <label for="other">Other</label><br>
+
+            </fieldset>
+             
+
+
+
+
+        <label>Click here to submit the form:</label>
+        <button type="submit">Submit</button><br>
+        </form>
+        <hr>
+    </body>
+</html>
